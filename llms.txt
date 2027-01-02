@@ -14,6 +14,7 @@ Geelong Pool Builders (https://geelongpoolbuilders.com.au/) is a free referral a
 - https://geelongpoolbuilders.com.au/ — Homepage and quote form
 - https://geelongpoolbuilders.com.au/pool-types/ — Pool types
 - https://geelongpoolbuilders.com.au/pool-costs/ — Pool costs
+- https://geelongpoolbuilders.com.au/pool-cost-calculator/ — Pool cost calculator: estimated price range from published Australian cost guides (estimate only)
 - https://geelongpoolbuilders.com.au/vic-pool-fencing-approvals/ — VIC fencing & approvals
 - https://geelongpoolbuilders.com.au/pool-builders-highton/ — Pool builders in Highton
 - https://geelongpoolbuilders.com.au/pool-builders-belmont/ — Pool builders in Belmont
